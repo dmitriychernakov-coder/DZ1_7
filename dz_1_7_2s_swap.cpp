@@ -12,7 +12,7 @@ void swap(int &a, int &b);
 int main(int argc, char** argv)
 {
 	int a = 5, b = 8;
-	std::cout << "address " << &a << "\n";
+
 	std::cout << "a = " << a << ", b = " << b << std::endl;
 
 	swap(a, b);
@@ -25,8 +25,6 @@ int main(int argc, char** argv)
 
 void swap(int &a, int &b)
 {
-
-
 	a += b;
 	b = a - b;
 	a -= b;
